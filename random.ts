@@ -14,6 +14,16 @@
 // ]
 // console.log(users1);
 
+const users: { name: string, age: number }[] = [
+    { name: `ayesha`, age: 21 },
+    { name: `salma`, age: 22 },
+    { name: `habiba`, age: 16 },
+    { name: `nafisha`, age: 12 },
+]
+
+console.log(users);
+
+
 //array-->string+number......array er moddhe string o number add korar way...........
 // const shopList: [string, number] = [`iPhone`, 145000];
 // console.log(shopList);
@@ -36,7 +46,7 @@
 //out put e type put kora ota optional
 
 //Ex--2.....multi params with multi data type....
-function calculate(numbers: number[], tax: number, accountant: string) {
-    return false
-}
-console.log(calculate([25, 45, 69], 0.3, `sabir`));
+// function calculate(numbers: number[], tax: number, accountant: string) {
+//     return false
+// }
+// console.log(calculate([25, 45, 69], 0.3, `sabir`));
